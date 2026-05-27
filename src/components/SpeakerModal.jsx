@@ -1,7 +1,6 @@
 import { useEffect } from 'react'
 
-function SpeakerModal({ speaker, onClose }) {
-  // Close on Escape key
+function SpeakerModal({ speaker, labels, onClose }) {
   useEffect(() => {
     function handleKey(e) {
       if (e.key === 'Escape') onClose()
@@ -10,7 +9,6 @@ function SpeakerModal({ speaker, onClose }) {
     return () => document.removeEventListener('keydown', handleKey)
   }, [onClose])
 
-  // Prevent body scroll while modal is open
   useEffect(() => {
     document.body.style.overflow = 'hidden'
     return () => { document.body.style.overflow = '' }
@@ -28,23 +26,21 @@ function SpeakerModal({ speaker, onClose }) {
             <p className="modal__title">{speaker.title}</p>
             <p className="modal__company">{speaker.company}</p>
             <div className="modal__social">
-              <a href={speaker.linkedin} target="_blank" rel="noopener noreferrer" className="social-link social-link--linkedin" aria-label="LinkedIn">
-                <LinkedInIcon />
-                LinkedIn
+              <a href={speaker.linkedin} target="_blank" rel="noopener noreferrer" className="social-link social-link--linkedin">
+                <LinkedInIcon /> LinkedIn
               </a>
-              <a href={speaker.twitter} target="_blank" rel="noopener noreferrer" className="social-link social-link--twitter" aria-label="Twitter/X">
-                <XIcon />
-                Twitter / X
+              <a href={speaker.twitter} target="_blank" rel="noopener noreferrer" className="social-link social-link--twitter">
+                <XIcon /> Twitter / X
               </a>
             </div>
           </div>
         </div>
 
         <div className="modal__body">
-          <h3 className="modal__section-heading">About</h3>
+          <h3 className="modal__section-heading">{labels.about}</h3>
           <p className="modal__bio">{speaker.fullBio}</p>
 
-          <h3 className="modal__section-heading">Sessions at the Summit</h3>
+          <h3 className="modal__section-heading">{labels.sessions}</h3>
           <ul className="modal__talks">
             {speaker.talks.map((talk, i) => (
               <li key={i} className="modal__talk-item">

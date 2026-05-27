@@ -1,25 +1,26 @@
 import Countdown from './Countdown'
+import { useLanguage } from '../context/LanguageContext'
+import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 function Hero() {
+  const { t } = useLanguage()
+  const h = t.hero
+  const ref = useScrollAnimation()
+
   function scrollToRegistration() {
     const section = document.getElementById('registration')
-    if (section) {
-      section.scrollIntoView({ behavior: 'smooth' })
-    }
+    if (section) section.scrollIntoView({ behavior: 'smooth' })
   }
 
   return (
-    <section className="hero">
+    <section className="hero scroll-reveal" ref={ref}>
       <div className="container hero__inner">
-        <p className="hero__label">October 15, 2026 · EPAM Kyiv Office &amp; Online</p>
-        <h1 className="hero__title">AI Adoption &amp; Innovation Summit 2026</h1>
-        <p className="hero__subtitle">
-          Where enterprise leaders, engineers, and AI practitioners come together to
-          accelerate responsible AI adoption — from strategy to production.
-        </p>
-        <Countdown />
+        <p className="hero__label">{h.label}</p>
+        <h1 className="hero__title">{h.title}</h1>
+        <p className="hero__subtitle">{h.subtitle}</p>
+        <Countdown t={h} />
         <button className="btn-primary" onClick={scrollToRegistration}>
-          Register Now
+          {h.cta}
         </button>
       </div>
     </section>
