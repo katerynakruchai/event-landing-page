@@ -2,29 +2,29 @@ import { useState } from 'react'
 
 const faqs = [
   {
-    question: 'Is attendance free?',
+    question: 'Will sessions be recorded and shared after the event?',
     answer:
-      'Yes! EPAM TechSummit 2026 is completely free for all registered attendees. Just fill in the registration form and you\'re all set.',
+      'Yes — all keynotes, talks, and the panel discussion will be recorded and made available to every registered attendee within 10 business days after the event. Workshop recordings are also shared, though some hands-on sections may be edited for clarity.',
   },
   {
-    question: 'Will the sessions be recorded?',
+    question: 'Can I attend remotely if I cannot make it to Kyiv in person?',
     answer:
-      'All keynotes and talks will be recorded and made available to registered attendees within 2 weeks after the event. Workshop recordings may be limited due to their interactive nature.',
+      'Absolutely. The summit runs in hybrid mode. Remote attendees receive a live-stream link and a dedicated Slack channel for Q&A. All sessions are streamed in real time with a 5-minute delay, and the recording is identical to the on-site cut.',
   },
   {
-    question: 'Is this event only for EPAM employees?',
+    question: 'Are there any technical prerequisites for the workshop?',
     answer:
-      'No — the event is open to the wider tech community. Engineers, architects, and tech leads from any company are welcome to attend.',
+      'For the RAG Pipeline workshop you will need a laptop with a modern browser and an active Azure account (free tier is sufficient). Step-by-step setup instructions will be emailed to registered attendees one week before the event. No prior Azure OpenAI experience is required.',
   },
   {
-    question: 'What should I bring on the day?',
+    question: 'Who should attend this summit?',
     answer:
-      'Bring a laptop if you\'d like to participate in the hands-on workshop. For talks and panels, just bring yourself and your curiosity. A photo ID may be required at the entrance.',
+      'The summit is aimed at software engineers, architects, AI/ML practitioners, product managers, and business leaders who are involved in planning or delivering AI initiatives inside their organizations. Sessions span both technical depth and strategic perspective, so there is value for attendees at all levels.',
   },
   {
-    question: 'Can I cancel my registration?',
+    question: 'Is there a cost to attend, and how do I get a refund if I cannot make it?',
     answer:
-      'Yes, you can cancel any time by emailing techsummit@epam.com. Since the event is free, there are no penalties — but we appreciate a heads-up so we can offer your spot to someone on the waitlist.',
+      'Attendance is completely free for all registered participants. If your plans change, simply email summit@epam.com to cancel your spot so we can offer it to someone on the waitlist — no penalties or refund process needed.',
   },
 ]
 

@@ -5,22 +5,25 @@ function About() {
         <h2 className="section__title">About the Event</h2>
         <div className="about__content">
           <p>
-            EPAM TechSummit 2026 is our flagship annual conference for software engineers,
-            tech leads, architects, and engineering managers. Each year we bring together
-            some of the brightest minds across EPAM and the wider tech community to share
-            knowledge, debate ideas, and inspire each other.
+            The <strong>AI Adoption &amp; Innovation Summit 2026</strong> is a one-day
+            conference dedicated to helping GPO teams and enterprise leaders scale
+            Generative AI solutions from proof-of-concept to production — covering
+            architecture patterns, model selection, cost optimization, and the
+            organizational change management required to make AI adoption stick.
           </p>
           <p>
-            This year's theme is <strong>"Engineering at Scale"</strong> — covering distributed
-            systems, AI-augmented development, platform engineering, and the human side of
-            growing high-performing teams. Whether you're a senior engineer looking to level
-            up your architecture skills or a team lead navigating the challenges of remote
-            collaboration, TechSummit 2026 has sessions designed for you.
+            A core theme this year is overcoming compliance and data governance challenges:
+            our sessions address GDPR and EU AI Act implications, responsible AI frameworks,
+            and practical approaches to maintaining data privacy while still unlocking the
+            full potential of large language models in regulated industries such as
+            healthcare, finance, and insurance.
           </p>
           <p>
-            Join us for a full day of talks, workshops, live demos, and networking. All
-            sessions are recorded and shared with registered attendees after the event.
-            Attendance is free — spots are limited, so register early.
+            Whether you are an engineering lead driving the technical roadmap or a
+            business stakeholder looking to quantify ROI, every session is designed to
+            deliver clear, actionable insights that you can bring back to your team on
+            Monday morning — driving measurable business value across GPO teams and
+            beyond.
           </p>
         </div>
       </div>

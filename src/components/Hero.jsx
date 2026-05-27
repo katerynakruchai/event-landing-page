@@ -1,3 +1,5 @@
+import Countdown from './Countdown'
+
 function Hero() {
   function scrollToRegistration() {
     const section = document.getElementById('registration')
@@ -9,12 +11,13 @@ function Hero() {
   return (
     <section className="hero">
       <div className="container hero__inner">
-        <p className="hero__label">June 20, 2026 · Kyiv, Ukraine</p>
-        <h1 className="hero__title">EPAM TechSummit 2026</h1>
+        <p className="hero__label">October 15, 2026 · EPAM Kyiv Office &amp; Online</p>
+        <h1 className="hero__title">AI Adoption &amp; Innovation Summit 2026</h1>
         <p className="hero__subtitle">
-          A one-day corporate conference bringing together engineers, architects, and leaders
-          to share knowledge, trends, and real-world experience.
+          Where enterprise leaders, engineers, and AI practitioners come together to
+          accelerate responsible AI adoption — from strategy to production.
         </p>
+        <Countdown />
         <button className="btn-primary" onClick={scrollToRegistration}>
           Register Now
         </button>
